@@ -60,3 +60,10 @@ Kallas också för Highlander Pattern, eftersom det bara kan finnas en.
 *Builder*
 
 *Model - View - Controller*
+
+*SOLID* Minnesregel för 5 principer för hur mjukvara ska designas. 
+1. Single-responsibility 
+2. Open/Closed 
+3. Liskov Substitution Principle 
+4. Interface Segregation Principle 
+5. Dependency Inversion Principle
