@@ -58,3 +58,5 @@ Kallas också för Highlander Pattern, eftersom det bara kan finnas en.
 *Abstract method*
 
 *Builder*
+
+*Model - View - Controller*
