@@ -18,4 +18,5 @@ Skriv inte mer kod än vad som behövs just nu.
 En klass, en metod eller en funktion ska inte göra mer än en sak
 
 Kommentarer är inte ersättning för bra variabel- och funktionsnamn
+
 En funktion eller metod ska inte ha mer än en nivå av indentering
