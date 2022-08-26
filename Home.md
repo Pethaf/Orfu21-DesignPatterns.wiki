@@ -49,34 +49,9 @@ Specifika mallar.
 *Singleton*
 Kallas också för Highlander Pattern, eftersom det bara kan finnas en.
  
-*Observer*
-classDiagram
-    class Subject {
-        registerObserver()
-        removeObserver()
-        notifyObservers()
-    }
-    <<interface>> Subject 
-    class Observer{
-        update()
-    }
-    <<interface>> Observer 
+*Observer* Används för att designa system där ett varierande antal entiteter behöver lyssna efter förändringar i en annan entitet. 
+![Observer](https://user-images.githubusercontent.com/13156655/186964686-56f09708-3083-4fe4-84d3-f0335089ae3d.svg)
 
-    class ConcreteSubject{
-        registerObserver()
-        removeObserver()
-        notifyObservers()
-        getState()
-        setState() 
-    }
-    class ConcreteObserver{
-        update() 
-        
-    }
-    ConcreteSubject --|> Subject 
-    ConcreteObserver --|> Observer
-    Subject --> Observer
-    ConcreteObserver --> ConcreteSubject
 *Command*
 
 *Proxy*
