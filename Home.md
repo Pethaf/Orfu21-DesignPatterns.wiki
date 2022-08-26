@@ -42,9 +42,14 @@ Uppsättning med mallar för att lösa vanligt förekommande problem i programme
 Specifika mallar. 
 
 *Singleton*
-Kallas också för Highlander Pattern, eftersom det bara kan finnas en. 
+Kallas också för Highlander Pattern, eftersom det bara kan finnas en.
+ 
 *Observer*
+
 *Command*
+
 *Proxy*
+
 *Abstract method*
+
 *Builder*
