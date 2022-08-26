@@ -14,7 +14,12 @@ Viscosity of design - När man står inför en förändring. När metoderna för
 
 Viscosity of enviroment - När utvecklingsmiljön är undermålig, ex när det tar väldigt lång tid att kompilera ett projekt.
 
+*Refaktorisering* 
 
+Ändringar i koden som **inte ändrar** funktionalitet, används för att göra koden bättre. 
+
+*SCOUT* 
+Lämna alltid koden i bättre skick än du hittade den. 
 
 *DRY - Don't repeat yourself* 
 
