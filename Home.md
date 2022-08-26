@@ -14,6 +14,20 @@ Viscosity of design - När man står inför en förändring. När metoderna för
 
 Viscosity of enviroment - När utvecklingsmiljön är undermålig, ex när det tar väldigt lång tid att kompilera ett projekt.
 
+Vecka 2 
+
+*Design patterns* 
+Uppsättning med mallar för att lösa vanligt förekommande problem i programmering. 
+Specifika mallar. 
+
+*Singleton*
+Kallas också för Highlander Pattern, eftersom det bara kan finnas en. 
+*Observer*
+*Command*
+*Proxy*
+*Abstract method*
+*Builder*
+
 
 *DRY - Don't repeat yourself* 
 
