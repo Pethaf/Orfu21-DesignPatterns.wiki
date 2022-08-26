@@ -1,7 +1,7 @@
 Vecka 1 
 
 Koddesign, principer för att skriva bra kod. 
-//-------------------------------------
+
 Symptom med tecken på ruttnade kod.
 
 **Rigidity** - När mjukvara är för svår att ändra.  När en projektledares rädsla för stor för problem med utvecklingen av mjukvaran för att låta utvecklare fixa kritiska problem, då har rigidity slagit in.
@@ -13,7 +13,7 @@ Symptom med tecken på ruttnade kod.
 **Viscosity of design **- När man står inför en förändring. När metoderna för att bevara designen är svårare än att implementera metoder som inte bevarar designen definieras designen med hög viskositet.
 
 **Viscosity of enviroment **- När utvecklingsmiljön är undermålig, ex när det tar väldigt lång tid att kompilera ett projekt.
-//-----------------------------
+
 
 *DRY - Don't repeat yourself* 
 
