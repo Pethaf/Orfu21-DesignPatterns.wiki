@@ -40,6 +40,8 @@ Kommentarer är inte ersättning för bra variabel- och funktionsnamn
 
 En funktion eller metod ska inte ha mer än en nivå av indentering
 
+*Teknisk skuld*
+
 Vecka 2 
 
 *Design patterns* 
