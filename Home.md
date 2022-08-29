@@ -1,3 +1,5 @@
+
+![structure-en-2x](https://user-images.githubusercontent.com/13156655/187151156-e62e384b-e263-47b1-83c5-34aa87818c11.png)
 Vecka 1 
 
 Koddesign, principer för att skriva bra kod. 
