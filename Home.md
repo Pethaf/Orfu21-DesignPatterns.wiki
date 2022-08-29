@@ -65,6 +65,7 @@ Singeltons används sällan i modern kod på grund av nackdelarna.
 ![Observer](https://user-images.githubusercontent.com/13156655/186964686-56f09708-3083-4fe4-84d3-f0335089ae3d.svg) Istället för att alla observatörer ska fråga den observerade efter förändringar så skickar den observerade ut ett meddelande till alla observatörer när någonting förändras. 
 
 C# har inbyggt stöd för observer pattern. Delegates och och events, Eventlistener i javascript 
+Push är nästan alltid bättre än pull. 
 *Command*
 
 *Proxy*
