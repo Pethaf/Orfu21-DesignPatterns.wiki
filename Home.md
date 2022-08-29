@@ -61,8 +61,8 @@ Singeltons används sällan i modern kod på grund av nackdelarna.
 ![1200px-Singleton_UML_class_diagram svg (1)](https://user-images.githubusercontent.com/13156655/187150874-7fd91140-393f-4098-aa61-bcd164577ad2.png)
 ![structure-en-2x](https://user-images.githubusercontent.com/13156655/187151156-e62e384b-e263-47b1-83c5-34aa87818c11.png) 
 
-*Observer* Används för att designa system där ett varierande antal entiteter behöver lyssna efter förändringar i en annan entitet. 
-![Observer](https://user-images.githubusercontent.com/13156655/186964686-56f09708-3083-4fe4-84d3-f0335089ae3d.svg)
+*Observer* Används för att designa system där ett varierande antal entiteter behöver lyssna efter och reagera på förändringar i en annan entitet. 
+![Observer](https://user-images.githubusercontent.com/13156655/186964686-56f09708-3083-4fe4-84d3-f0335089ae3d.svg) Istället för att alla observatörer ska fråga den observerade efter förändringar så skickar den observerade ut ett meddelande till alla observatörer när någonting förändras. 
 
 *Command*
 
