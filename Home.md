@@ -49,7 +49,13 @@ Uppsättning med mallar för att lösa vanligt förekommande problem i programme
 Specifika mallar. 
 
 *Singleton*
-Kallas också för Highlander Pattern, eftersom det bara kan finnas en.
+Kallas också för Highlander Pattern, eftersom det bara kan finnas en. Säkerställer att det bara finns en enda instans av en klass och att den är tillgänglig överallt. 
+**Fördelar**
+T.ex. Externa system där det är önskvärt att bara skapa en enda anslutning 
+Spara data som ska delas av hela applikationen 
+**Nackdelar** 
+Svår att ersätta i testning 
+Skapar tätta kopplingar, gör det svårt att bryta ut. 
  
 *Observer* Används för att designa system där ett varierande antal entiteter behöver lyssna efter förändringar i en annan entitet. 
 ![Observer](https://user-images.githubusercontent.com/13156655/186964686-56f09708-3083-4fe4-84d3-f0335089ae3d.svg)
