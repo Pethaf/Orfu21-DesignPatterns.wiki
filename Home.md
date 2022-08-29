@@ -68,6 +68,7 @@ C# har inbyggt stöd för observer pattern. Delegates och och events, Eventliste
 Push är nästan alltid bättre än pull. 
 *Command*
 
+
 *Proxy*
 
 *Abstract method*
