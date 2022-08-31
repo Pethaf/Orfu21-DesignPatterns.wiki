@@ -77,6 +77,17 @@ Push är nästan alltid bättre än pull.
 
 *Model - View - Controller*
 
+*Code Smells* 
+
+Code smells är **indikationer** på att koden är dålig, det kan finnas bra anledningar till att koden faktiskt ser ut som den gör. 
+
+Olika exempel på code smells. 
+*Bloaters* 
+Klasser, metoder och/eller funktioner som är så stora att de är oöverskådliga. 
+Ex på bloaters. 
+**Långa metoder** 
+Metoder bör inte vara över 10 rader långa. 
+
 *SOLID* Minnesregel för 5 principer för hur mjukvara ska designas. 
 1. Single-responsibility 
 2. Open/Closed 
